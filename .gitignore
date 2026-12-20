@@ -1,0 +1,21 @@
+# Dane (zbiór jest duży i ma własną licencję - pobierz go osobno)
+data/*
+!data/.gitkeep
+
+# Wyniki generowane przez skrypty
+wyniki/*
+!wyniki/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
